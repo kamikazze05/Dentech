@@ -1,0 +1,201 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #2d92f8, #a2cdf8);
+    min-height: 100vh;
+}
+
+.login-form {
+    width: 100%;
+}
+
+.input-group {
+    margin-bottom: 12px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #cfd8dc;
+    font-size: 14px;
+}
+
+.forgot-password {
+    text-align: left;
+    margin-bottom: auto;
+}
+
+.forgot-password a {
+    font-size: 13px;
+    color: #1e88e5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.hero-login {
+    margin-top: 60px;
+    text-align: center;
+    color: white;
+    text-shadow: 0px 4px 4px rgba(0,0,0,0.4);
+}
+
+
+
+.title-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.title-text {
+    text-align: center;
+}
+
+.title-large {
+    font-size: clamp(40px, 8vw, 96px);
+    font-family: "Gotham Black", Arial, sans-serif;
+}
+
+.title-small {
+    margin-top: -20px;
+    font-size: clamp(40px, 6vw, 70px);
+    font-family: "Gotham Black", Arial, sans-serif;
+}
+
+
+.tooth {
+    height: 1em;
+    vertical-align: middle;
+    margin: 0 -10px;
+}
+
+
+.clinic-logo {
+    width: 200px;
+    height: auto;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.65);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    margin-top: 40px;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 50%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  width: 1000px;
+  height: 1000px;
+  background: url('images/tooth.png') no-repeat center;
+  background-size: contain;
+  opacity: 0.17;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+
+
+label {
+    font-size: 14px;
+    margin-top: 12px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+
+
+.login-button {
+    margin-top: 25px;
+    display: flex;
+}
+
+.login-buttons.center {
+    justify-content: center;
+}
+
+.login-button {
+    background: #b18cff;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+
+.text-center {
+    text-align: center;
+    margin-top: 15px;
+}
+
+a {
+    color: #2d92f8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+@media (max-width: 600px) {
+    .clinic-logo {
+        width: 70px;
+    }
+
+    .title-small {
+        margin-top: -10px;
+    }
+}

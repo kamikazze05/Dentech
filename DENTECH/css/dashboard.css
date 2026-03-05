@@ -1,0 +1,140 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #2d92f8, #a2cdf8);
+  min-height: 100vh;
+  display: flex;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 50%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  width: 1000px;
+  height: 1000px;
+  background: url('images/tooth.png') no-repeat center;
+  background-size: contain;
+  opacity: 0.17;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+.sidebar {
+  width: 260px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-box {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo-box img {
+  width: 80px;
+}
+
+.logo-box h2 {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.logo-box p {
+  font-size: 13px;
+  color: #555;
+}
+
+
+nav a {
+  display: block;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav a.active,
+nav a:hover {
+  background: #7faaff;
+  color: white;
+}
+
+nav a.logout {
+  margin-top: auto;
+  background: #ff6b6b;
+  color: white;
+}
+
+nav a.booknow {
+  margin-top: auto;
+  background: #91ff02;
+  color: white;
+}
+
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+
+.topbar h1 {
+  color: white;
+  margin-bottom: 30px;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+
+.activity {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.activity h2 {
+  margin-bottom: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}

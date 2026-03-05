@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="./css/admin.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+
+<?php
+// ================= DATABASE CONNECTION =================
+$conn = mysqli_connect("localhost", "root", "", "dental_db");
+
+if (!$conn) {
+    die("Connection failed: " . mysqli_connect_error());
+}
+
+// ================= TOTAL PATIENTS =================
+$patients = mysqli_query($conn, "SELECT COUNT(*) AS total FROM patients");
+$total_patients = mysqli_fetch_assoc($patients)['total'];
+
+// ================= APPOINTMENTS TODAY =================
+$today = date("Y-m-d");
+$today_query = mysqli_query($conn, 
+    "SELECT COUNT(*) AS total FROM appointments WHERE appointment_date = '$today'");
+$appointments_today = mysqli_fetch_assoc($today_query)['total'];
+
+// ================= PENDING REQUESTS =================
+$pending_query = mysqli_query($conn, 
+    "SELECT COUNT(*) AS total FROM appointments WHERE status = 'Pending'");
+$total_pending = mysqli_fetch_assoc($pending_query)['total'];
+
+// ================= TOTAL ADMINS =================
+$admin_query = mysqli_query($conn, 
+    "SELECT COUNT(*) AS total FROM users WHERE role = 'admin'");
+$total_admins = mysqli_fetch_assoc($admin_query)['total'];
+?>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="images/logo.png" alt="Logo">
+      <span>Admin Panel</span>
+    </div>
+
+    <ul class="menu">
+      <li class="active">Dashboard</li>
+      <li>Patients</li>
+      <li>Appointments</li>
+      <li>Users</li>
+      <li>Reports</li>
+      <li>Settings</li>
+      <li class="logout">Logout</li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <h1>Dashboard Overview</h1>
+      <p>Manalili-Peña Dental Clinic</p>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h2><?php echo $total_patients; ?></h2>
+        <p>Total Patients</p>
+      </div>
+
+      <div class="card">
+        <h2><?php echo $appointments_today; ?></h2>
+        <p>Appointments Today</p>
+      </div>
+
+      <div class="card">
+        <h2><?php echo $total_pending; ?></h2>
+        <p>Pending Requests</p>
+      </div>
+
+      <div class="card">
+        <h2><?php echo $total_admins; ?></h2>
+        <p>Admins</p>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

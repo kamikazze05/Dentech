@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DENTECH - Registration</title>
+    <link href="https://fonts.googleapis.com/css?family=Gotham+Black&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Content&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/register.css">
+</head>
+<body>
+
+    
+
+<section class="registration-page">
+    <div class="hero-register">
+        <div class="title-wrapper">
+            <div class="title-text">
+                <h1 class="title-large">Manalili-Peña</h1>
+                <h2 class="title-small">Dent<img src="images/v1_30.png" class="tooth">l Clinic</h2>
+            </div>
+            <img src="images/logo.png" alt="Clinic Logo" class="clinic-logo">
+        </div>
+
+
+    </div>
+
+
+
+    <div class="container registration-box">
+        <h1>Patient Registration</h1>
+        <p>Create a new account and fill in your details</p>
+
+        
+
+        <form action="/dentech/php/register.php" method="POST">
+
+            
+            <div class="section-title">Account Info</div>
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" minlength="8" placeholder="Password must be at least 8 characters." required>
+            
+
+            <label for="cpassword">Confirm Password</label>
+            <input type="password" id="cpassword" name="cpassword" placeholder="Confirm password" required>
+
+            
+            <div class="section-title">Patient Information</div>
+            <div class="row">
+                <div>
+                    <label>Date of Birth</label>
+                    <input type="date" name="bdate">
+
+                    <label>Religion</label>
+                    <input type="text" name="religion">
+
+                    <label>Home Address</label>
+                    <input type="text" name="address">
+
+                    <label>Occupation</label>
+                    <input type="text" name="occupation">
+                </div>
+                <div>
+                    <label>Sex</label>
+                    <select name="sex">
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+
+                    <label>Nickname</label>
+                    <input type="text" name="nickname">
+
+                    <label>Mobile No.</label>
+                    <input type="text" name="mobile">
+
+                    <label>Dental Insurance</label>
+                    <input type="text" name="insurance">
+                </div>
+            </div>
+
+            
+            <div class="section-title">Dental History</div>
+            <div class="row">
+                <div>
+                    <label>Previous Dentist</label>
+                    <input type="text" name="prev_dentist">
+                </div>
+                <div>
+                    <label>Last Dental Visit</label>
+                    <input type="text" name="last_visit">
+                </div>
+            </div>
+
+           
+            <div class="section-title">Medical History</div>
+            <div>
+                <label>Name of Physician:</label>
+                <input type="text" name="physician_name">
+
+                <label>Office Address:</label>
+                <input type="text" name="physician_address">
+
+                <label>Special (if applicable):</label>
+                <input type="text" name="physician_special">
+
+                <label>Office Number:</label>
+                <input type="text" name="physician_number">
+
+                <label>Are you in good health?</label>
+                <select name="good_health">
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+
+                <label>If no, what condition?</label>
+                <input type="text" name="condition_details">
+
+                <label>Serious illnesses or operations?</label>
+                <select name="serious_illness">
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+
+                <label>If so, specify:</label>
+                <input type="text" name="serious_illness_details">
+            </div>
+
+          
+            <div class="question">
+                <label>1. Have you ever been hospitalized?</label>
+                <div class="options">
+                    <label><input type="radio" name="hospitalized" value="Yes"> Yes</label>
+                    <label><input type="radio" name="hospitalized" value="No"> No</label>
+                </div>
+                <input type="text" name="hospitalized_details" placeholder="If yes, when and why?">
+            </div>
+
+           
+            <div class="question">
+                <label>2. Are you taking any medication?</label>
+                <div class="options">
+                    <label><input type="radio" name="medication" value="Yes"> Yes</label>
+                    <label><input type="radio" name="medication" value="No"> No</label>
+                </div>
+                <input type="text" name="medication_details" placeholder="If yes, specify">
+            </div>
+
+           
+            <div class="question">
+                <label>3. Do you use alcohol or other dangerous drugs?</label>
+                <div class="options">
+                    <label><input type="radio" name="alcohol" value="Yes"> Yes</label>
+                    <label><input type="radio" name="alcohol" value="No"> No</label>
+                </div>
+            </div>
+
+            <!-- TOBACCO -->
+            <div class="question">
+                <label>4. Do you use tobacco products?</label>
+                <div class="options">
+                    <label><input type="radio" name="tobacco" value="Yes"> Yes</label>
+                    <label><input type="radio" name="tobacco" value="No"> No</label>
+                </div>
+            </div>
+
+            
+            <div class="question">
+                <label>5. Are you allergic to any of the following?</label>
+                <div class="checkbox-grid">
+                    <label><input type="checkbox" name="allergies[]" value="Penicillin"> Penicillin</label>
+                    <label><input type="checkbox" name="allergies[]" value="Aspirin"> Aspirin</label>
+                    <label><input type="checkbox" name="allergies[]" value="Latex"> Latex</label>
+                    <label><input type="checkbox" name="allergies[]" value="Sulfa Drugs"> Sulfa Drugs</label>
+                    <label><input type="checkbox" name="allergies[]" value="Other"> Other</label>
+                </div>
+            </div>
+
+          
+            <h3>Check if you have or had:</h3>
+            <div class="illness-grid">
+                <label><input type="checkbox" name="illnesses[]" value="Diabetes"> Diabetes</label>
+                <label><input type="checkbox" name="illnesses[]" value="Heart Disease"> Heart Disease</label>
+                <label><input type="checkbox" name="illnesses[]" value="Asthma"> Asthma</label>
+                <label><input type="checkbox" name="illnesses[]" value="Stroke"> Stroke</label>
+                <label><input type="checkbox" name="illnesses[]" value="Cancer"> Cancer</label>
+                <label><input type="checkbox" name="illnesses[]" value="High Blood Pressure"> High Blood Pressure</label>
+            </div>
+
+            <div class="buttons">
+                <input type="submit" value="Register" class="register-button">
+            </div>
+    </form>
+
+    </div>
+</section>
+
+</body>
+</html>

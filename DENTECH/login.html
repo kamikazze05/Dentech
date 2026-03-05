@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css?family=Gotham+Black&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Content&display=swap" rel="stylesheet" />
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>DENTECH</title>
+        <link rel="stylesheet" href="./css/login.css" />
+    </head>
+    <body>
+
+        <div class="login-page">
+
+
+            <section class="hero-login">
+            <div class="title-wrapper">
+
+                <div class="title-text">
+                <h1 class="title-large">Manalili-Peña</h1>
+                <h2 class="title-small">Dent<img src="images/v1_30.png" class="tooth">l Clinic</h2>
+                </div>
+
+
+                <img src="images/logo.png" alt="Clinic Logo" class="clinic-logo">
+
+            </div>
+            </section>
+
+
+            <div class="container login-box">
+            <h1>Login</h1>
+            <p>Please login to your account</p>
+
+                <form action="php/login.php" method="POST">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter a password" required>
+
+                    <div>
+                        <input type="submit" value="Login" class="login-button">
+                    </div>
+
+                    <p class="text-center">Don’t have an account? <a href="register.html">Register</a></p>
+
+                    <div class="text-center">
+                        <a href="forgot_password.php">Forgot password?</a>
+                    </div>
+
+                   
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

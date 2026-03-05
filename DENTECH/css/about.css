@@ -1,0 +1,142 @@
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: linear-gradient(to right, #2d92f8, #a2cdf8);
+    font-family: Content, sans-serif;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 50%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  width: 1000px;
+  height: 1000px;
+  background: url('images/tooth.png') no-repeat center;
+  background-size: contain;
+  opacity: 0.17;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+.header {
+  width: 100%;
+  padding: 15px 5%;
+  background: linear-gradient(#ffffff, #83beee);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0 4px 4px rgba(0,0,0,0.25);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+    width: 80px;
+}
+.nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav a {
+  font-size: 20px;
+  color: #5f5b5b;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: #000000;
+}
+
+.title-large {
+  font-size: clamp(40px, 8vw, 46px);
+  font-family: "Gotham Black";
+}
+
+.title-small {
+  margin-top: -20px;
+  font-size: clamp(20px, 6vw, 25px);
+  font-family: "Gotham Black";
+  
+}
+
+.tooth {
+    height: 2em;            
+    vertical-align: middle; 
+    margin-left: -11px;
+    margin-right: -11px;
+    padding: 0;
+    display: inline-block;
+    gap: 0;
+}
+
+.hero {
+  padding: 1px 1%;
+  text-align: left;
+  color: white;
+  text-shadow: 0px 4px 4px rgba(0,0,0,0.4);
+}
+
+.about-content {
+    width: 100%;
+    padding: 40px 5%;
+    display: flex;
+    gap: 40px;
+}
+
+.about-right {
+    flex: 1;
+}
+
+.about-text {
+    font-size: 22px;
+    line-height: 1.6;
+    background: rgba(255,255,255,0.7);
+    padding: 25px 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 4px rgba(0,0,0,0.25);
+    margin-bottom: 25px;
+}
+.services {
+    padding-left: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.offers {
+    font-size: 33px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+@media (max-width: 992px) {
+    .about-content {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-text { font-size: 18px; }
+    .services { font-size: 18px; }
+
+    .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .nav a {
+    font-size: 16px;
+  }
+}
+
+
